@@ -1,0 +1,24 @@
+{
+  "name": "ai-checkin-board",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI 智能打卡表 - 基于本地 Ollama qwen3:8b 自动生成打卡计划并定时提醒",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4178",
+    "server": "node server/index.js",
+    "start": "node server/index.js",
+    "serve": "npm run build && node server/index.js",
+    "db": "node scripts/db-cli.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

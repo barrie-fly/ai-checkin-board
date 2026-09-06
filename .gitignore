@@ -18,6 +18,7 @@ backups
 .env
 .env.*
 *.env
+!.env.example
 *.key
 *.pem
 *.p12
